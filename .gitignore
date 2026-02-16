@@ -1,0 +1,146 @@
+!install/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+llamaindex/
+.venv/
+
+# IDE
+# VSCode: Ignore all except shared configuration files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+# Ignore user-specific VSCode files
+.vscode/launch.json
+.vscode/*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.docker
+# Keep example files
+!.env.docker.example
+docker-compose.override.yml
+
+# ChromaDB
+chroma_db/
+chroma_db_data/
+*.chroma
+chroma_data/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Project specific
+data/
+documents/
+*.pdf
+*.docx
+*.txt
+temp/
+tmp/
+
+# Configuration files (user-specific)
+databases_config.json
+database_config.json
+database_config.json.*
+*.local.json
+config.local.json
+
+# Lock files (optional - uncomment if you don't want to commit)
+# uv.lock
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Model files (if any)
+*.bin
+*.safetensors
+models/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Temporary files
+*.whl
+*.tmp
+
+# docker export
+docker-images-export/
+
+# Swagger UI static assets (keep these for offline use)
+# Uncomment the line below if you don't want to commit downloaded assets
+# static/swagger-ui/
+
+# Allow checked-in NLTK data stored under the `https:/` path for offline use
+# These lines explicitly un-ignore that folder so files like .txt/.pickle are tracked.
+!nltk_data/
+!nltk_data/**
+
+# requirements.txt should be uploaded
+!requirements.txt
+
+install/

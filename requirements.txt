@@ -1,0 +1,44 @@
+# FastAPI and server dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic>=2.8.0
+pydantic-settings>=2.1.0
+python-multipart>=0.0.6  # Required for file upload (Form data)
+
+# LlamaIndex core
+llama-index==0.14.8
+llama-index-vector-stores-chroma>=0.4.2
+llama-index-embeddings-ollama>=0.1.0
+llama-index-llms-ollama>=0.1.0
+
+# Database
+chromadb>=0.5.17
+pymysql==1.1.0
+sqlalchemy>=2.0.40
+cryptography>=46.0.3
+mysql-connector-python>=9.5.0
+
+# Utilities
+python-dotenv==1.0.0
+aiofiles==23.2.1
+httpx>=0.27.0
+
+# Logging
+loguru==0.7.2
+
+# Document parsing (for file upload API)
+pypdf>=3.0.0  # PDF parsing
+pymupdf>=1.23.0  # PDF parsing (alternative, may be required by LlamaIndex)
+python-docx>=1.0.0  # Word document parsing
+docx2txt>=0.8  # Required by LlamaIndex for reading Word documents
+beautifulsoup4>=4.12.0  # HTML parsing
+lxml>=4.9.0  # HTML/XML parsing (required by beautifulsoup4 for better performance)
+pandas>=2.0.0  # CSV parsing (required by LlamaIndex for CSV files)
+markdown>=3.5.0  # Markdown parsing
+markdown2>=2.5.4  # Markdown parsing
+# Note: Text (.txt) and JSON (.json) are handled by Python standard library, no extra dependencies needed
+
+# Remote file access
+paramiko>=3.4.0  # For SSH/SCP functionality
+
+requests~=2.32.5
